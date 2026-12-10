@@ -9,4 +9,4 @@ Disallow: /js/
 Disallow: /css/
 
 # Indica o caminho do seu Sitemap para agilizar a indexação
-Sitemap: https://sabedoriasimples.blog/sitemap.xml
+Sitemap: https://sabedoriasimples.qzz.io/sitemap.xml
